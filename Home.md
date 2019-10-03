@@ -8,7 +8,7 @@ to make the code much easier to maintain and save your time on building your app
 <P>This JavaScript library use the customized tag and customized attributes to let you<br>
 create an object (fully functioning html element) via "fill in the blanks" on the html tag.<br>
 Making accessibiity easy to learn and use and master.<br>
-I call it potato.js or o.js
+I call it <font style="color:blue">potato.js</font> or <font style="color:blue">o.js</font>
 </P>
 <P>The basic syntax of the code is looked like this:</P>
 <PRE style="margin-top:-5px">
@@ -29,4 +29,4 @@ For example if you want to create a button to alert out "my potato button" you j
 </tr>
 </table>
 <p>※You can use the keyword "potato" or just "o" as the [system name] for example < o-button-mybutton /> also will do.
-I call it OButton</p> 
+I call it <font style="color:blue">OButton</font></p> 
