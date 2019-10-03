@@ -28,4 +28,4 @@ For example if you want to create a button to alert out "my potato button" you j
 </td>
 </tr>
 </table>
-<p>※You can use the keyword potato or just o in the code for example <o-button-mybutton> also will do.</p> 
+<p>※You can use the keyword "potato" or just "o" in the code for example < o-button-mybutton /> also will do.</p> 
