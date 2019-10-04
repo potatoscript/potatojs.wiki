@@ -35,7 +35,7 @@ LoadFile "C:/php/libpq.dll"</CODE></PRE>
 　This is done by editing the PATH variable.<br>
 　Add the following to PATH in Environment variables.
 <PRE><CODE>;c:\php;c:\Apache24;c:\Apache24\bin</CODE></PRE>
-　(Control Panel → System Properties → Advanced → Environment Variables → System variables → Path). </CODE></PRE><br><br>
+Control Panel → System Properties → Advanced → Environment Variables → System variables → Path. </CODE></PRE><br><br>
 　We can also set this from the command prompt.<br>
 <PRE><CODE>set PATH "%PATH%;c:\php;c:\apache24;c:\apache24\bin"/M</CODE></PRE>
 </p>
