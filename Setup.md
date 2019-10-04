@@ -77,5 +77,5 @@ extension_dir = "ext"</CODE></PRE>
 
 Save the changes and open a command prompt. Check to make sure it shows loaded modules. 
 
-C:\%gt php -m
+C:\> php -m
 </p>
