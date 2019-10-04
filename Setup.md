@@ -1,4 +1,9 @@
 <H2>B. Setup Apache</H2>
+To use the library for your Web application you need a web server service.<br>
+Apache is the most widely used web server software.<br> 
+Developed and maintained by Apache Software Foundation,<br> 
+Apache is an open source software available for free.<br><br>
+
 <p>
 1. Download Apache 2.4 and above from http://www.apachelounge.com/download/<br>
 　Extract the zip copy Apache24 to the root of C:\. This will be C:\Apache24 when it is all done. 
@@ -49,7 +54,8 @@ LoadFile "C:/php/libpq.dll"</CODE></PRE>
 <PRE><CODE>c:\%gt sc config Apache2.4 start= demand</CODE></PRE>
 　Now lets check Apache settings by issuing the command<br> 
 <PRE><CODE>c:\Apache24\bin\httpd -S</CODE></PRE>
-　At this point we can start Apache service and open a web browser and go to localhost and get the Apache It Works! page.
+　At this point we can start Apache service and open a web browser and go to localhost<br> 
+　and get the Apache It Works! page.
 </p>
 <br><br>
 <p>
