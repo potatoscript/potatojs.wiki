@@ -1,4 +1,4 @@
-
+B. SETUP APACHE
 <p>1. Download Apache 2.4 and above from http://www.apachelounge.com/download/<br>
       Extract the zip copy Apache24 to the root of C:\. This will be C:\Apache24 when it is all done. 
 </p>
