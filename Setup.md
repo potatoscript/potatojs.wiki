@@ -29,61 +29,47 @@ LoadFile "C:/php/libpq.dll"</CODE></PRE>
 6. Register the path where the application reside.<br>
 　This is done by editing the PATH variable.<br>
 　Add the following to PATH in Environment variables.
-<PRE><CODE>;c:\php;c:\Apache24;c:\Apache24\bin
-(Control Panel → System Properties → Advanced → Environment Variables → System variables → Path). </CODE></PRE>
+<PRE><CODE>;c:\php;c:\Apache24;c:\Apache24\bin</CODE></PRE>
+　(Control Panel → System Properties → Advanced → Environment Variables → System variables → Path). </CODE></PRE><br><br>
 　We can also set this from the command prompt.<br>
-set PATH "%PATH%;c:\php;c:\apache24;c:\apache24\bin"/M
+<PRE><CODE>set PATH "%PATH%;c:\php;c:\apache24;c:\apache24\bin"/M</CODE></PRE>
+</p>
+<p>
+7. Save and reboot the system.<br>
+　Next we need to input a value for ServerName variable.<br>
+　You will have to un-comment it. Save the changes to the config file.<br>
+　Next move to the Register Apache Service step. 
+</p>
+<p>
+8. Register Apache Service<br>
+　Open a command prompt and type. 
+<PRE><CODE>c:\apache24\bin\httpd -k install</CODE></PRE>
+　If do not want Apache starting automatically at start-up/reboot:<br>
+　Command line <br>
+<PRE><CODE>c:\%gt sc config Apache2.4 start= demand</CODE></PRE>
+　Now lets check Apache settings by issuing the command<br> 
+<PRE><CODE>c:\Apache24\bin\httpd -S</CODE></PRE>
+　At this point we can start Apache service and open a web browser and go to localhost and get the Apache It Works! page.
+</p>
+<br><br>
+<p>
+9. PHP Edits<br>
+　Edits php.ini file to tell it to load support for mysql and the location for the extensions.<br>
+　Since there is not a already set php.ini file we need to rename one of the two examples to php.ini.<br>
 
+ <PRE><CODE>Rename c:\php\php.ini-development to php.ini</CODE></PRE>
 
-
-7. Save and reboot the system.
- Next we need to input a value for ServerName variable.
- You will have to un-comment it. Save the changes to the config file.
- Next move to the Register Apache Service step. 
-
-8. Register Apache Service
- Open a command prompt and type. 
-
-c:\apache24\bin\httpd -k install
-
-
-
-If do not want Apache starting automatically at start-up/reboot:
- Command line 
-
-c:\%gt sc config Apache2.4 start= demand
-
-
-
-Now lets check Apache settings by issuing the command 
-
-c:\Apache24\bin\httpd -S
-
-
-
-At this point we can start Apache service and open a web browser and go to localhost and get the Apache It Works! page.
-
-9. PHP Edits
- Edits php.ini file to tell it to load support for mysql and the location for the extensions.
- Since there is not a already set php.ini file we need to rename one of the two examples to php.ini.
-
- Rename c:\php\php.ini-development to php.ini
-
- Now let's edit php.ini
- Uncomment extension directory. 
-
-; Directory in which the loadable extensions (modules) reside.
+　Now let's edit php.ini<br>
+　Uncomment extension directory. 
+<PRE><CODE>; Directory in which the loadable extensions (modules) reside.
 ; http://php.net/extension-direct
 ; extension_dir = "./"
 ; On windows:
-extension_dir = "ext"
-
-Uncomment mysql module
-extension=php_mysqli.dll
-
-
+extension_dir = "ext"</CODE></PRE>
+　Uncomment mysql module<br>
+　extension=php_mysqli.dll
 
 Save the changes and open a command prompt. Check to make sure it shows loaded modules. 
 
 C:\%gt php -m
-
+</p>
