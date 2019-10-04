@@ -1,1 +1,1 @@
-Copyright (c) 2019 LIM KIAN SENG        and can be reached at potatoscript@yahoo.com
+Copyright (c) 2019 LIM KIAN SENG all rights reserved       and can be reached at potatoscript@yahoo.com
