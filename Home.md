@@ -11,10 +11,7 @@ Making accessibiity easy to learn and use and master.<br>
 I call it <b>potato.js</b> or <b>o.js</b>
 </P>
 <P>The basic syntax of the code is looked like this:</P>
-<PRE style="margin-top:-5px">
-<CODE class="language-javascript">
-< <I>[<b>system name</b>]</I>-<I>[<b>object type</b>]</I>-<I>[<b>object id</b>]</I>  <I>[attribute1 attribute2...]</I> /></CODE>
-</PRE>
+<PRE><CODE>< <I>[<b>system name</b>]</I>-<I>[<b>object type</b>]</I>-<I>[<b>object id</b>]</I>  <I>[attribute1 attribute2...]</I> /></CODE></PRE>
 <P>
 For example if you want to create a button to alert out "my potato button" you just write the following code on the html document:
 </P>
