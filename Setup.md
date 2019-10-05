@@ -1,4 +1,9 @@
-<H2>B. Setup Apache</H2>
+<H2>B. Setup potato.js</H2>
+1. Download the library file from https://github.com/potatoscript/potato.js<br>
+2. Put the following code inside your html file.<br>
+<img class="spotlight" alt="画像に含まれている可能性があるもの:テキスト" src="https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/71395057_126951138705197_6741435712102465536_n.jpg?_nc_cat=107&amp;_nc_oc=AQmUNKhs3QVFTqdI3B8y5MSDaEjYKORg_fdxzTAhmoyeKwpvZzBRlP5GTBiwvPFMm4g&amp;_nc_ht=scontent-nrt1-1.xx&amp;oh=1d8fb11fe1692266b58a22fde017afcb&amp;oe=5E24520B" style="width: 661px; height: 197px;" aria-busy="true">
+
+<H2>C. Setup Apache</H2>
 To use the library for your Web application you need a web server service.<br>
 Apache is the most widely used web server software.<br> 
 Developed and maintained by Apache Software Foundation,<br> 
