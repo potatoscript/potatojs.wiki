@@ -1,13 +1,25 @@
 <H2>B. Setup potato.js</H2>
-1. Download the library file from https://github.com/potatoscript/potato.js<br>
+
+1. Download the library files from https://github.com/potatoscript/potato.js<br>
+
 2. Put the following code inside your html file.<br>
-<img class="spotlight" alt="画像に含まれている可能性があるもの:テキスト" src="https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/71395057_126951138705197_6741435712102465536_n.jpg?_nc_cat=107&amp;_nc_oc=AQmUNKhs3QVFTqdI3B8y5MSDaEjYKORg_fdxzTAhmoyeKwpvZzBRlP5GTBiwvPFMm4g&amp;_nc_ht=scontent-nrt1-1.xx&amp;oh=1d8fb11fe1692266b58a22fde017afcb&amp;oe=5E24520B" style="width: 661px; height: 197px;" aria-busy="true">
+　<img class="spotlight" alt="" src="https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/71530995_126958382037806_1962412798545756160_n.jpg?_nc_cat=106&amp;_nc_oc=AQkU2tztQhq7bN27dArAJcuGSx-ERqMx0p4cG5bTEFqUshkS-q1wRRuCBr6R_UvJIp0&amp;_nc_ht=scontent-nrt1-1.xx&amp;oh=05da7556c43b0ed09de984d7f6764531&amp;oe=5E2B5CD9" style="width: 660px; height: 189px;">
+
+3. Organize your files in your server or localhost as below:<br>
+　<img class="spotlight" alt="画像に含まれている可能性があるもの:テキスト" src="https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/71397793_126978198702491_7698933554746490880_n.jpg?_nc_cat=100&amp;_nc_oc=AQmgdVka3KA0aBH4SeOO6Tcd7DocdHFmLbkjDL4-mEXP4B8Ym6lEAfPFMx34uj3JFdo&amp;_nc_ht=scontent-nrt1-1.xx&amp;oh=7a5760b9bf1b33806cfab9281a787b45&amp;oe=5E2B0BCA" aria-busy="true" style="width: 359px; height: 166px;">
+
+4. Run your application as:  http://localhost/potato/demo/potato.html<br>
+But before that you got to setup your localhost or web server by installing Apache or IIS.
+
 
 <H2>C. Setup Apache</H2>
 To use the library for your Web application you need a web server service.<br>
 Apache is the most widely used web server software.<br> 
 Developed and maintained by Apache Software Foundation,<br> 
 Apache is an open source software available for free.<br><br>
+
+You can install the Apache from XAMPP https://www.apachefriends.org/download.html<br>
+or from http://www.apachelounge.com/download/ and install it manually as below:<brs>
 
 <p>
 1. Download Apache 2.4 and above from http://www.apachelounge.com/download/<br>
