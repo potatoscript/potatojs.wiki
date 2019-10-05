@@ -1,6 +1,6 @@
-<H2>B. Setup potato.js</H2>
+<H2>B. Setup potato.html.js</H2>
 
-1. Download the library files from https://github.com/potatoscript/potato.js<br>
+1. Download the library files from https://github.com/potatoscript/potato.html.js<br>
 
 2. Put the following code inside your html file.<br>
 　<img class="spotlight" alt="" src="https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/71530995_126958382037806_1962412798545756160_n.jpg?_nc_cat=106&amp;_nc_oc=AQkU2tztQhq7bN27dArAJcuGSx-ERqMx0p4cG5bTEFqUshkS-q1wRRuCBr6R_UvJIp0&amp;_nc_ht=scontent-nrt1-1.xx&amp;oh=05da7556c43b0ed09de984d7f6764531&amp;oe=5E2B5CD9" style="width: 660px; height: 189px;">
