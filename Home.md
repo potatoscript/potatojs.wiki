@@ -2,13 +2,13 @@
 <P>While coding for web application normally people will manage the code by separated<br>
 them into three difference files with the extensions <blue>.html</blue>, <blue>.css</blue> and <blue>.js</blue> respectively.<br>
 
-<b>potato.js</b> is the another way of coding the web application.<br> 
+<b>potato.html.js</b> is the another way of coding the web application.<br> 
 It group the relevant code into one location (a html tag) to make the code much easier to maintain<br> 
 and save your time on building your application.</P>
 <P>This JavaScript library use the customized tag and customized attributes to let you<br>
 create an object (fully functioning html element) via "fill in the blanks" on the html tag.<br>
 Making accessibiity easy to learn and use and master.<br>
-I call it <b>potato.js</b> or <b>o.js</b>
+I call it <b>potato.html.js</b> or <b>o.js</b>
 </P>
 <P>The basic syntax of the code is looked like this:</P>
 <PRE><CODE>< <I>[<b>system name</b>]</I>-<I>[<b>object type</b>]</I>-<I>[<b>object id</b>]</I>  <I>[attribute1 attribute2...]</I> /></CODE></PRE>
