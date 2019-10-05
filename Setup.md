@@ -3,7 +3,7 @@
 1. Download the library files from https://github.com/potatoscript/potato.html.js<br>
 
 2. Put the following code inside your html file.<br>
-　<img class="spotlight" alt="" src="https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/71530995_126958382037806_1962412798545756160_n.jpg?_nc_cat=106&amp;_nc_oc=AQkU2tztQhq7bN27dArAJcuGSx-ERqMx0p4cG5bTEFqUshkS-q1wRRuCBr6R_UvJIp0&amp;_nc_ht=scontent-nrt1-1.xx&amp;oh=05da7556c43b0ed09de984d7f6764531&amp;oe=5E2B5CD9" style="width: 660px; height: 189px;">
+　<img class="spotlight" alt="" src="https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/72346706_127024275364550_1705865670287163392_n.jpg?_nc_cat=105&amp;_nc_oc=AQl-TurbOXyTLwQ0tPeUeqWVq3UIwG8Z1MGunfCI8pJ04ohZV1PkfTO7UyCy0nOyghQ&amp;_nc_ht=scontent-nrt1-1.xx&amp;oh=2b12ece96ef4fa6d272eab3e2e40b6f3&amp;oe=5E2B7BB6" style="width: 660px; height: 181px;">
 
 3. Organize your files in your server or localhost as below:<br>
 　<img class="spotlight" alt="画像に含まれている可能性があるもの:テキスト" src="https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/71397793_126978198702491_7698933554746490880_n.jpg?_nc_cat=100&amp;_nc_oc=AQmgdVka3KA0aBH4SeOO6Tcd7DocdHFmLbkjDL4-mEXP4B8Ym6lEAfPFMx34uj3JFdo&amp;_nc_ht=scontent-nrt1-1.xx&amp;oh=7a5760b9bf1b33806cfab9281a787b45&amp;oe=5E2B0BCA" aria-busy="true" style="width: 359px; height: 166px;">
