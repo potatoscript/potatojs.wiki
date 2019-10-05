@@ -8,7 +8,7 @@ and save your time on building your application.</P>
 <P>This JavaScript library use the customized tag and customized attributes to let you<br>
 create an object (fully functioning html element) via "fill in the blanks" on the html tag.<br>
 Making accessibiity easy to learn and use and master.<br>
-I call it <b>potato.html.js</b> or <b>o.js</b>
+
 </P>
 <P>The basic syntax of the code is looked like this:</P>
 <PRE><CODE>< <I>[<b>system name</b>]</I>-<I>[<b>object type</b>]</I>-<I>[<b>object id</b>]</I>  <I>[attribute1 attribute2...]</I> /></CODE></PRE>
