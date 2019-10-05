@@ -1,10 +1,10 @@
 <H2>A. Introduction</H2>
 <P>While coding for web application normally people will manage the code by separated<br>
 them into three difference files with the extensions <blue>.html</blue>, <blue>.css</blue> and <blue>.js</blue> respectively.<br>
-For a small project it is fine, but when dealing with a project with thousands or million<br>
-of lines of code then you are going to get into trouble.<br>
-<blue>potato.js</blue> provide the solution. It group the relevant code into one location (a html tag)<br>
-to make the code much easier to maintain and save your time on building your application.</P>
+
+<b>potato.js</b> is the another way of coding the web application.<br> 
+It group the relevant code into one location (a html tag) to make the code much easier to maintain<br> 
+and save your time on building your application.</P>
 <P>This JavaScript library use the customized tag and customized attributes to let you<br>
 create an object (fully functioning html element) via "fill in the blanks" on the html tag.<br>
 Making accessibiity easy to learn and use and master.<br>
