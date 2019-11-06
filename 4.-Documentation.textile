@@ -1,6 +1,6 @@
 ※all the value was set to "px" therefore no need to write "px" again after the value for all the attribute.
 <h1>OButton</h1>
-<p><o-button-id /></p>
+<p>.<o-button-id /></p>
 <table>
   <tr>
     <th>Attribute Name</th>
