@@ -1,6 +1,8 @@
 ※all the value was set to "px" therefore no need to re-write "px" again after the value.
-<b>OButton</b>
 <table>
+  <tr>
+   <th><h2>OButton</h2></th>
+ </tr>
   <tr>
     <th>Attribute Name</th>
     <th>Description</th>
