@@ -1,5 +1,11 @@
 <table>
   <tr>
-    <th style="background:yellow">Attribute</th><th>Description</th>
+    <th>Attribute</th><th>Description</th>
+  </tr>
+  <tr>
+    <td>background</td><td>Specifies the background color of it</td>
+  </tr>
+  <tr>
+    <td>border</td><td>Sets the border color and border thickness of it</td>
   </tr>
 </table>
