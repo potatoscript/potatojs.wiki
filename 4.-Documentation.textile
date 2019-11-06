@@ -1,5 +1,5 @@
 <table>
-  <tr style="background:yellow">
-    <th>Attribute</th><th>Description</th>
+  <tr>
+    <th style="background:yellow">Attribute</th><th>Description</th>
   </tr>
 </table>
