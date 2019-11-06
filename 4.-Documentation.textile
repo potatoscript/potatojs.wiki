@@ -1,11 +1,71 @@
+※all the value was set to "px" therefore no need to write "px" again after the value for all the attribute.
+<h1>OButton</h1>
+<p><o-button-id /></p>
 <table>
   <tr>
-    <th>Attribute</th><th>Description</th>
+    <th>Attribute Name</th>
+    <th>Description</th>
+    <th>Remark</th>
   </tr>
   <tr>
-    <td>background</td><td>Specifies the background color of it</td>
+    <td><b>background</b></td>
+    <td>Specifies the background color of it</td>
+    <td>set to "grey" by default</td>
   </tr>
   <tr>
-    <td>border</td><td>Sets the border color and border thickness of it</td>
+    <td>border</td>
+    <td>Sets the border color and border thickness of it</td>
+    <td>set to "1px solid black" by default</td>
   </tr>
+  <tr>
+    <td>borderRadius</td>
+    <td>Defines the radius of the border of all corner</td>
+    <td>set to "5" by default</td> 
+  </tr>
+  <tr>
+    <td>click</td>
+    <td>Fires on a mouse click on the element</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>color</td>
+    <td>Sets the color of text</td>
+    <td>set to "black" by default</td>
+  </tr>
+  <tr>
+    <td>fontSize</td>
+    <td>Specifies the font size of text</td>
+    <td>set to "15" by default</td>
+  </tr>
+  <tr>
+    <td>fontWeight</td>
+    <td>Specifies the weight of a font</td>
+    <td>set to "normal" by default</td>
+  </tr>
+  <tr>
+    <td>height</td>
+    <td>Sets the height of an element</td>
+    <td>set to "30" by default</td>
+  </tr>
+  <tr>
+    <td>hoverText</td>
+    <td>Sets the text on mouseover </td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>id</td>
+    <td>Specifies a unique id for an element</td>
+    <td>if no id attribute provided the "tag -id" will be used as the object id</td>
+  </tr>
+  <tr>
+    <td>image</td>
+    <td>Specifies an icon for an element</td>
+    <td>"iconFile iconWidth iconHeight"</td>
+  </tr>
+  <tr>
+    <td>width</td>
+    <td>Sets the width of an element</td>
+    <td>set to "100" by default</td>
+  </tr>
+  
 </table>
