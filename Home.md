@@ -1,4 +1,5 @@
 Welcome to the potato.html.js wiki!
 
-*[[Setup|2. Setup]]
-*[[Tutorial|3. Youtube Tutorial]]
+- [[Setup|Setup]]
+- [[Tutorial|Youtube Tutorial]]
+- [[Documentation|Documentation]]
