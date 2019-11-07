@@ -1,5 +1,5 @@
-"OButton":OButton
-"OText":OText
+* "OButton":#OButton
+* "OText":#OText
 
 ※all the value was set to "px" therefore no need to re-write "px" again after the value.
 
