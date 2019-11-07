@@ -1,6 +1,5 @@
-
-* [OButton](# OButton)
-* OText
+"OButton":OButton
+"OText":OText
 
 ※all the value was set to "px" therefore no need to re-write "px" again after the value.
 
@@ -74,5 +73,6 @@
     <td>Sets the width of an element</td>
     <td>set to "100" by default</td>
   </tr>
-  
 </table>
+
+# OText
