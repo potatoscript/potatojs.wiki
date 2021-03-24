@@ -1,6 +1,6 @@
 |Potato.js JavaScript Library|
 |----|
-| [Setup](https://github.com/potatoscript/potato.js/wiki/1. Setup)|
+| [Setup](https://github.com/potatoscript/potato.js/wiki/1.Setup)|
 | [[Documentation|2. Documentation]] | 
 | [[Tutorial|3. Youtube Tutorial]] |
 
