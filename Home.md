@@ -1,6 +1,5 @@
 # Potato.js 
 
-||Potato.js|
 |----|---|
 |1. | [Setup](https://github.com/potatoscript/potato.js/wiki/1.-Setup)|
 |2. | [Documentation](https://github.com/potatoscript/potato.js/wiki/2.-Documentation) | 
