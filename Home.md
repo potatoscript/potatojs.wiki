@@ -1,4 +1,10 @@
 # Potato.js 
+
+||Potato.js|
+|----|---|
+|1. | [Setup](https://github.com/potatoscript/potato.js/wiki/1.-Setup)|
+|2. | [Documentation](https://github.com/potatoscript/potato.js/wiki/2.-Documentation) | 
+|3. | [YouTube Tutorial](https://github.com/potatoscript/potato.js/wiki/3.-YouTube-Tutorial)|
  
  * The JavaScript Library that turn complicated code into something more restful.\
  potato javascript is the another way of coding the web application.\
@@ -16,11 +22,7 @@ Webアプリケーションを作成するのJavaScriptです。\
 をはるかに容易にし、コードの記述を減らしてコードをシンプルに保ち、\
 アプリケーションの構築時間を節約します。習得、使用、習得が簡単です。
 
-||Potato.js|
-|----|---|
-|1. | [Setup](https://github.com/potatoscript/potato.js/wiki/1.-Setup)|
-|2. | [Documentation](https://github.com/potatoscript/potato.js/wiki/2.-Documentation) | 
-|3. | [YouTube Tutorial](https://github.com/potatoscript/potato.js/wiki/3.-YouTube-Tutorial)
+
 
 
 
