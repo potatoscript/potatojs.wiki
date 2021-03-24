@@ -7,6 +7,7 @@
 
 
 *Remark 
+
 you can refer to your wiki page by using `[[Documentation|2. Documentation]] ` or
  `[Documentation](https://github.com/potatoscript/potato.js/wiki/2.-Documentation)`
  you use "-" for the space and it wouldn't show up in your page title
