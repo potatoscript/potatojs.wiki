@@ -21,7 +21,9 @@ Webアプリケーションを作成するのJavaScriptです。\
 をはるかに容易にし、コードの記述を減らしてコードをシンプルに保ち、\
 アプリケーションの構築時間を節約します。習得、使用、習得が簡単です。
 
-
+* The basic syntax of the code is looked like this:\
+コードの基本的な構文は次のようになります。\
+![alt text](https://potatoscript.github.io/homepage/potato-syntax.gif "Basic syntax")
 
 
 
